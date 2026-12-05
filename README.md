@@ -43,7 +43,7 @@ Este GitHub reúne meus projetos e a evolução do meu trabalho como desenvolved
     <td width="50%" valign="top">
       <b>Envio automatizado de e-mails</b><br>
       Sistema criado em 2022 para automatizar um trabalho repetitivo de envio de e-mails, desenvolvido para ajudar meus pais na rotina profissional.<br><br>
-      <sub>TECNOLOGIAS_DO_PROJETO</sub>
+      <sub>Python</sub>
     </td>
   </tr>
 </table>
