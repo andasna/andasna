@@ -36,12 +36,12 @@ Este GitHub reúne meus projetos e a evolução do meu trabalho como desenvolved
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="LINK_DO_REPOSITORIO_ESTUDA_AI">Estuda AI</a></b><br>
+      <b><a href="https://github.com/FelipeRodriguesA/Estuda-Ai">Estuda AI</a></b><br>
       Auxílio de estudos para preparação para vestibulinhos, com personalização por inteligência artificial. Apresentado como TCC no curso de Desenvolvimento de Sistemas da ETEC Jorge Street.<br><br>
       <sub>React · JavaScript · HTML · CSS</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="LINK_DO_REPOSITORIO_EMAILS">Envio automatizado de e-mails</a></b><br>
+      <b>Envio automatizado de e-mails</b><br>
       Sistema criado em 2022 para automatizar um trabalho repetitivo de envio de e-mails, desenvolvido para ajudar meus pais na rotina profissional.<br><br>
       <sub>TECNOLOGIAS_DO_PROJETO</sub>
     </td>
